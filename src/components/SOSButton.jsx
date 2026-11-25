@@ -51,10 +51,15 @@ export default function SOSButton({ onTrigger, armed = false, label = "HOLD FOR 
             width: 220,
             height: 220,
             borderRadius: "50%",
+            userSelect: "none",
+            WebkitUserSelect: "none",
+            WebkitTouchCallout: "none",
             border: "1.5px solid #D7263D"
           }}
         />
       ))}
+
+
 
       {/* Hold progress ring */}
       <svg width={232} height={232} style={{ position: "absolute", transform: "rotate(-90deg)" }}>
@@ -77,6 +82,8 @@ export default function SOSButton({ onTrigger, armed = false, label = "HOLD FOR 
         onPointerDown={start}
         onPointerUp={cancel}
         onPointerLeave={cancel}
+        onPointerCancel={cancel}
+        onContextMenu={(e) => e.preventDefault()}
         animate={{ scale: holding ? 0.94 : 1 }}
         whileTap={{ scale: 0.94 }}
         aria-label="Hold to send emergency alert"
