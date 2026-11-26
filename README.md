@@ -11,7 +11,7 @@ Live: **https://asap-sos.vercel.app**
 - Splash screen with the animated red-circle reveal, onboarding carousel (first launch only), Google/Apple sign-in (no password), a permissions walkthrough, and the main app (Home, Call, Broadcasts, Settings).
 - A built-in dataset of verified national and all-36-state-plus-FCT emergency numbers, with nearest-state resolution from GPS so the right number surfaces automatically (`src/data/emergencyNumbers.js`).
 - One-tap `tel:` calling (browsers can't silently dial — this opens the dialer pre-filled, which is the most a web app can do)
-- A configurable panic button: hold-to-arm SOS that can call a saved number, open a broadcast composer, record a 30-second video straight to the device, or ask each time.
+- A configurable panic button: hold-to-arm SOS that can call a saved number, open a broadcast composer, record a 30 second video straight to the device, or ask each time.
 - Broadcast alerts (text or video) to nearby or wider users, a live feed of nearby alerts, and false-alarm reporting with automatic 2-week suspension after 3 reports.
 - Installable as a PWA (the "Install" / "Add to Home Screen" prompt appears automatically on supported browsers) and works offline for cached pages, saved numbers, and queues broadcasts/reports made while offline to sync later.
 - "Get help" button that opens WhatsApp directly: `https://wa.me/2348109352330`.
