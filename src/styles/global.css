@@ -39,6 +39,15 @@ html,
 body,
 #root {
   height: 100%;
+    -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+
+input, textarea {
+  -webkit-user-select: text;
+  user-select: text;
 }
 
 body {
