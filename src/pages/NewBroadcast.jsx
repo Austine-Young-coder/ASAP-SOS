@@ -34,12 +34,21 @@ export default function NewBroadcast() {
       setSent(true);
       setTimeout(() => navigate("/broadcasts"), 1200);
     } catch (e) {
-      setError("Couldn't send right now — it'll go out when you're back online.");
-      setTimeout(() => navigate("/broadcasts"), 1500);
+      console.error(e);
+      setError(e.message || "Couldn't send, try again");
+      setTimeout(() => navigate("/broadcasts"), 11500);
     } finally {
       setSending(false);
     }
   };
+
+
+
+
+
+
+
+
 
   return (
     <div style={{ position: "fixed", inset: 0, background: "#0B0E14", zIndex: 995, display: "flex", flexDirection: "column" }}>
