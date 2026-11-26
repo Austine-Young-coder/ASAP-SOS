@@ -29,7 +29,7 @@ export function useAuth() {
 
   const signInWithGoogle = useCallback(async () => {
     if (!supabaseConfigured) {
-      throw new Error("Sign-in isn't configured yet. Add Supabase keys to enable this.");
+      throw new Error("Error");
     }
     return supabase.auth.signInWithOAuth({
       provider: "google",
