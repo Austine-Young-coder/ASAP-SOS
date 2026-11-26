@@ -9,7 +9,7 @@ import { useGeolocation } from "../hooks/useGeolocation";
 import { nearestState } from "../data/emergencyNumbers";
 import { getLocal } from "../lib/storage";
 
-const WHATSAPP_HELP_URL = "https://wa.me/2348109352330";
+const WHATSAPP_HELP_URL = "https://wa.me/2349014945716";
 
 export default function Home() {
   const navigate = useNavigate();
